@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202611301801170LTR2V</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261130180117IA3VWU</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Atenas</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Miguel de Alba Caballero</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796055123938</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>015d2cee-6786-4877-990e-2d6426a6a3ed</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Sobre qué vamos a hablar?</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sobre qué vamos a hablar?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Sobre qué vamos a hablar?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>015d2cee-6786-4877-990e-2d6426a6a3ed</odePageId>
+      <odeBlockId>block-mx3h8syg-cjp8vg5rg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>015d2cee-6786-4877-990e-2d6426a6a3ed</odePageId>
+          <odeBlockId>block-mx3h8syg-cjp8vg5rg</odeBlockId>
+          <odeIdeviceId>idevice-1796055789974-onefmbun2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <pre><img src="{{context_path}}/content/resources/atenas aire.jpg" width="678" height="452" style="width: 100%; height: 250px; object-fit: cover; float: left;" /></pre>
+<hr />
+<pre><span style="font-family: 'book antiqua', palatino, serif;"><span style="font-size: 14pt;">Introducción<br />Atenas, la capital de Grecia, es una de las ciudades más antiguas del mundo y tiene más de 3.000 años de historia. Su nombre viene de Atenea, la diosa griega<br />de la sabiduría, y su monumento más famoso, el Partenón, fue construido en su honor. En el siglo V a. C., Atenas vivió su época de mayor esplendor y fue la<br />cuna de la democracia, la filosofía y el teatro, por lo que se la considera el origen de gran parte de la cultura occidental. En este trabajo analizaremos su <br />historia, su patrimonio y su importancia para entender el mundo actual.</span><br /><br /></span><br /><br /><br /> </pre>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796055789974-onefmbun2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<pre><img src=\"{{context_path}}/content/resources/atenas aire.jpg\" width=\"678\" height=\"452\" style=\"width: 100%; height: 250px; object-fit: cover; float: left;\" /></pre>\n<hr />\n<pre><span style=\"font-family: 'book antiqua', palatino, serif;\"><span style=\"font-size: 14pt;\">Introducción<br />Atenas, la capital de Grecia, es una de las ciudades más antiguas del mundo y tiene más de 3.000 años de historia. Su nombre viene de Atenea, la diosa griega<br />de la sabiduría, y su monumento más famoso, el Partenón, fue construido en su honor. En el siglo V a. C., Atenas vivió su época de mayor esplendor y fue la<br />cuna de la democracia, la filosofía y el teatro, por lo que se la considera el origen de gran parte de la cultura occidental. En este trabajo analizaremos su <br />historia, su patrimonio y su importancia para entender el mundo actual.</span><br /><br /></span><br /><br /><br /> </pre>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx3hwzlz-26tji94ru</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Población y Dimensiones</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Población y Dimensiones</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx3hwzlz-26tji94ru</odePageId>
+      <odeBlockId>block-mx3i0t15-4ah1faezb</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx3hwzlz-26tji94ru</odePageId>
+          <odeBlockId>block-mx3i0t15-4ah1faezb</odeBlockId>
+          <odeIdeviceId>idevice-1796057096438-wab1f4y5n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="font-family: 'book antiqua', palatino, serif;">Atenas es la ciudad más grande de Grecia y su centro político y económico. El municipio de Atenas, que es el núcleo histórico, tiene unos 640.000 habitantes y ocupa apenas 39 km². Sin embargo, la ciudad ha crecido tanto que se ha unido a los municipios vecinos y forma la llamada Gran Atenas, con más de 3 millones de habitantes. Esa zona urbana abarca unos 400 km², y en ella vive casi un tercio de la población total del país. Está situada en la región del Ática, entre el mar Egeo y varias montañas, y su puerto, el Pireo, es uno de los más importantes del Mediterráneo.</span></p>
+<p><img src="{{context_path}}/content/resources/atenas ciudad.jpg" width="700" height="438" alt="" /></p>
+<p><br style="clear: both;" /><br style="clear: both;" /></p>
+<p style="text-align: left;"><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796057096438-wab1f4y5n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"font-family: 'book antiqua', palatino, serif;\">Atenas es la ciudad más grande de Grecia y su centro político y económico. El municipio de Atenas, que es el núcleo histórico, tiene unos 640.000 habitantes y ocupa apenas 39 km². Sin embargo, la ciudad ha crecido tanto que se ha unido a los municipios vecinos y forma la llamada Gran Atenas, con más de 3 millones de habitantes. Esa zona urbana abarca unos 400 km², y en ella vive casi un tercio de la población total del país. Está situada en la región del Ática, entre el mar Egeo y varias montañas, y su puerto, el Pireo, es uno de los más importantes del Mediterráneo.</span></p>\n<p><img src=\"{{context_path}}/content/resources/atenas ciudad.jpg\" width=\"700\" height=\"438\" alt=\"\" /></p>\n<p><br style=\"clear: both;\" /><br style=\"clear: both;\" /></p>\n<p style=\"text-align: left;\"><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx3iaqwl-rc7295mc5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>El Partenón</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El Partenón</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx3iaqwl-rc7295mc5</odePageId>
+      <odeBlockId>block-mx3iased-95hnomgr3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx3iaqwl-rc7295mc5</odePageId>
+          <odeBlockId>block-mx3iased-95hnomgr3</odeBlockId>
+          <odeIdeviceId>idevice-1796057562180-8prrs9fs7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Partenón_1.avif" width="1870" height="1052" style="width:100%; height:250px; object-fit:cover;" /></p>
+<p><span style="font-size: 14pt; font-family: 'book antiqua', palatino, serif;">El Partenón es el templo más importante de la Acrópolis y el símbolo de Atenas. Se construyó entre los años 447 y 432 a. C., durante el gobierno de Pericles, para honrar a la diosa Atenea. Sus arquitectos fueron Ictino y Calícrates, y el escultor Fidias dirigió la decoración. Es de estilo dórico, mide unos 70 metros de largo por 31 de ancho y está rodeado de 46 columnas exteriores de mármol. A lo largo de los siglos fue iglesia cristiana y mezquita. En 1687 sufrió graves daños cuando una explosión destruyó parte del edificio, que se usaba como polvorín. Hoy está en proceso de restauración y es Patrimonio de la Humanidad de la UNESCO.</span></p>
+<p><span style="font-size: 14pt; font-family: 'book antiqua', palatino, serif;"></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796057562180-8prrs9fs7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Partenón_1.avif\" width=\"1870\" height=\"1052\" style=\"width:100%; height:250px; object-fit:cover;\" /></p>\n<p><span style=\"font-size: 14pt; font-family: 'book antiqua', palatino, serif;\">El Partenón es el templo más importante de la Acrópolis y el símbolo de Atenas. Se construyó entre los años 447 y 432 a. C., durante el gobierno de Pericles, para honrar a la diosa Atenea. Sus arquitectos fueron Ictino y Calícrates, y el escultor Fidias dirigió la decoración. Es de estilo dórico, mide unos 70 metros de largo por 31 de ancho y está rodeado de 46 columnas exteriores de mármol. A lo largo de los siglos fue iglesia cristiana y mezquita. En 1687 sufrió graves daños cuando una explosión destruyó parte del edificio, que se usaba como polvorín. Hoy está en proceso de restauración y es Patrimonio de la Humanidad de la UNESCO.</span></p>\n<p><span style=\"font-size: 14pt; font-family: 'book antiqua', palatino, serif;\"></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx3ih5ye-42a7s17ta</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>El Fútbol en Atenas</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El Fútbol en Atenas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx3ih5ye-42a7s17ta</odePageId>
+      <odeBlockId>block-mx3iiog7-zdkxhvyji</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx3ih5ye-42a7s17ta</odePageId>
+          <odeBlockId>block-mx3iiog7-zdkxhvyji</odeBlockId>
+          <odeIdeviceId>idevice-1796057930309-8t0fsttkq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/karaiskakis.jpg" width="658" height="465" alt="" /> <strong>Estadio Georgios Karaiskakis, estadio del Olympiacos</strong></p>
+<p><span style="font-size: 14pt; font-family: 'book antiqua', palatino, serif;">El fútbol es el deporte más popular de la ciudad, y en ella hay tres grandes clubes que dominan el fútbol griego. El Olympiacos, de color rojo y blanco, juega en el Pireo y es el equipo con más títulos de liga del país. El Panathinaikos, de color verde, es uno de los clubes más antiguos y tiene también muchos seguidores. El AEK de Atenas, de colores amarillo y negro, fue fundado en 1924 por griegos que habían llegado desde Constantinopla. Los partidos entre ellos son muy intensos, sobre todo el "derbi de los eternos rivales" entre Olympiacos y Panathinaikos.</span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796057930309-8t0fsttkq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/karaiskakis.jpg\" width=\"658\" height=\"465\" alt=\"\" /> <strong>Estadio Georgios Karaiskakis, estadio del Olympiacos</strong></p>\n<p><span style=\"font-size: 14pt; font-family: 'book antiqua', palatino, serif;\">El fútbol es el deporte más popular de la ciudad, y en ella hay tres grandes clubes que dominan el fútbol griego. El Olympiacos, de color rojo y blanco, juega en el Pireo y es el equipo con más títulos de liga del país. El Panathinaikos, de color verde, es uno de los clubes más antiguos y tiene también muchos seguidores. El AEK de Atenas, de colores amarillo y negro, fue fundado en 1924 por griegos que habían llegado desde Constantinopla. Los partidos entre ellos son muy intensos, sobre todo el \"derbi de los eternos rivales\" entre Olympiacos y Panathinaikos.</span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
